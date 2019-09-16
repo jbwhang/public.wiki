@@ -1,9 +1,7 @@
 Welcome to the public wiki!
 ### 이곳은
 자바 프로그래밍을 학습하기 위해 만든 공간입니다.
-* 리스트1
-* 리스트2
-> 코드
+
 ```
 package JOB;
 import java.util.Scanner;
